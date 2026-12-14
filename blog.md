@@ -16,6 +16,10 @@ I mainly write about:
 
 Most posts are written as **research notes, engineering deep dives, or companion articles** to my papers and open-source projects.
 
+## Latest Posts
+
+- **2026-12-14** — [How a Backdoor Gets Triggered: Inside an Agent Security Prototype]({% post_url 2026-12-14-backdoor-triggers %})
+
 ### Where I Write
 
 - **[Medium](https://newt-tan.medium.com)** — Technical write-ups and vulnerability disclosures, including practical deep dives and security case studies.
