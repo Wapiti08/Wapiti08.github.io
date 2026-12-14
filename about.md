@@ -47,7 +47,7 @@ External Supervisors:
 
 External Collabrators:
 - Wenbo Guo (Nanyang Technological University)
-- Run Hao (Aarhus University)
+- Run Hao (Aarhus University/ByteDance)
 - Bo Shao (CISPA)
 - Chongyang Xu (MPI SWS)
 - JieWen Luo (Royal Holloway, University of London)
@@ -97,7 +97,6 @@ Visiting research collaboration with Dr Marc Juarez, focusing on Agent/DNN based
 
 ## Other Links
 <p style="text-align: center; font-size: 0.95em;">
-  <a href="https://leetcode.com/u/Wapiti08/">LeetCode</a> ·
   <a href="https://tryhackme.com/p/Newt08">TryHackMe</a> ·
   <a href="https://pentesterlab.com/profile/Newt">PentesterLab</a> ·
   <a href="https://app.hackthebox.com/users/181704?profile-top-tab=machines&ownership-period=1M&profile-bottom-tab=prolabs">Hack The Box</a>
