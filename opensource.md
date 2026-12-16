@@ -5,47 +5,44 @@ permalink: /opensource/
 
 ## Featured Projects
 
-### Trace2PoC
+### AgentCrucible (Ongoing)
 
-**Runtime-evidence-guided agentic vulnerability discovery for MCP servers and AI agent tools.**
+**Attack AI agents. Observe what happens. Test your defenses.**
 
-Trace2PoC turns source-level vulnerability hypotheses into minimized, replayable proofs of concept. It analyzes MCP server and agent-tool repositories, plans adversarial tool interactions, executes them in isolation, and validates impact using deterministic runtime evidence. The language model proposes what to test; runtime oracles decide whether a vulnerability is real.
-
-**Status:** Design and early implementation; no public repository yet
-**Stack:** Agentic workflows, MCP, sandboxed execution, runtime tracing
-**Focus:** Vulnerability discovery, runtime verification, PoC minimization
-
----
-
-### Agentic Security Lab
-
-**Security workbench for attacking, observing, and securing agentic AI and MCP systems.**
-
-Agentic Security Lab brings together automated attack simulation, sandboxed tool execution, runtime monitoring, and detection testing. It provides vulnerable agent and MCP test targets, attack runners, detectors, binary-analysis components, and reproducible reporting workflows for agentic security research.
+A security workbench with vulnerable AI agent and MCP targets, automated attacks, and runtime monitoring for reproducible experiments and detection testing.
 
 **Stack:** Python, Docker, MCP, sandboxed execution, runtime monitoring
-**Focus:** Agentic AI security, attack simulation, detection validation
-**Links:** [GitHub](https://github.com/Wapiti08/agentic-security-lab)
+**Links:** [GitHub](https://github.com/Wapiti08/AgentCrucible)
 
 ---
 
-### MCP-SandboxScan
+### SandScope
 
-**WASM-based secure execution and hybrid analysis framework for MCP tools.**
+**See what MCP tools actually do when they run.**
 
-MCP-SandboxScan analyzes the behavior of LLM agent tool integrations in a sandboxed runtime. It is designed to detect risky file access, network behavior, suspicious command execution, secret exposure, and unsafe tool-server patterns.
+SandScope uses a WASM sandbox and hybrid analysis to uncover risky file access, network activity, command execution, and secret exposure in AI agent tools.
 
 **Stack:** Rust, WASM, Python, MCP, runtime tracing
-**Focus:** Agentic AI security, tool sandboxing, runtime behavior analysis
-**Links:** [GitHub](https://github.com/Wapiti08/MCP-SandboxScan) · [Paper](https://arxiv.org/pdf/2601.01241)
+**Links:** [GitHub](https://github.com/Wapiti08/SandScope) · [Paper](https://arxiv.org/pdf/2601.01241)
+
 ---
 
 ### SynthChain
 
-**APT-style software supply chain attack simulation framework.**
+**Simulate supply chain attacks to test what your defenses can see.**
 
-SynthChain simulates realistic software and AI supply chain compromise scenarios across package ecosystems, CI/CD workflows, Docker/ML pipelines, and cloud-connected development environments.
+SynthChain models APT-style compromises across software packages, CI/CD, and Docker/ML pipelines to study runtime visibility and benchmark detection.
 
 **Stack:** Python, Go, NPM, Docker, CI/CD, provenance graphs
-**Focus:** Supply chain attack simulation, runtime observability, detection benchmark design
 **Links:** [zenodo](https://zenodo.org/records/22133892) · [Paper / Preprint](https://arxiv.org/pdf/2603.16694)
+
+---
+
+### Trace2PoC (Ongoing)
+
+**Turn suspected vulnerabilities into replayable proofs of concept.**
+
+Trace2PoC is being built to test MCP servers and AI agent tools in isolation. An LLM proposes attacks; runtime evidence verifies their impact and guides PoC minimization.
+
+**Status:** Design and early implementation; no public repository yet
+**Stack:** Agentic workflows, MCP, sandboxed execution, runtime tracing
